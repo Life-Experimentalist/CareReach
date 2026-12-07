@@ -125,3 +125,7 @@ Each user enters their own Gemini API key via the **⚙️ AI Settings** panel i
 ## License
 
 Apache 2.0 — see [LICENSE](LICENSE).
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/carereach](https://vkrishna04.me/projects/carereach).
